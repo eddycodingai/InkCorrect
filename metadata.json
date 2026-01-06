@@ -1,0 +1,7 @@
+{
+  "name": "InkCorrect - Bilingual OCR & Spelling Checker",
+  "description": "An advanced tool to identify and correct spelling or grammar errors in handwritten or typed Chinese and English text using Gemini's multimodal capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

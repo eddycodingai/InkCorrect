@@ -1,0 +1,104 @@
+Copyright (c) 2024 InkCorrect
+
+NOTICE: This software was generated using Google AI Studio, a proprietary platform
+developed by Google. This software is subject to Google's Terms of Service and
+Generative AI Additional Terms of Service.
+
+GOOGLE AI STUDIO TERMS
+
+This software was created using Google AI Studio. By using, distributing, or
+modifying this software, you acknowledge and agree to comply with:
+
+1. **Google Terms of Service**: https://policies.google.com/terms
+2. **Google Generative AI Additional Terms**: https://policies.google.com/terms/generative-ai
+3. **Google AI Studio Terms**: As specified by Google AI Studio platform
+
+INTELLECTUAL PROPERTY RIGHTS
+
+According to Google's Terms of Service:
+- You retain intellectual property rights to content you create using Google AI Studio
+- However, by using Google's services, you grant Google a worldwide, non-exclusive,
+  royalty-free license to host, reproduce, distribute, and use your content for
+  operating and improving their services
+- Google may use content submitted to their services (including prompts and generated
+  responses) to improve their machine learning models
+
+PERMITTED USES
+
+This software may be used in accordance with Google AI Studio's terms, which
+typically include:
+- Personal or internal business use
+- Development and prototyping purposes
+- Commercial use (subject to Google's terms and any applicable fees)
+
+RESTRICTIONS
+
+Your use of this software is subject to the following restrictions:
+- You must comply with all applicable Google Terms of Service
+- You must comply with all applicable laws and regulations
+- You may not use this software in violation of Google's terms
+- Distribution and modification rights are subject to Google's terms
+
+THIRD-PARTY SERVICES
+
+This software uses third-party AI services through OpenRouter (https://openrouter.ai).
+By using this software, you acknowledge and agree to:
+
+1. **OpenRouter Terms**: Your use of OpenRouter's services is subject to
+   OpenRouter's Terms of Service, available at https://openrouter.ai/terms.
+
+2. **AI Model Providers**: This software may utilize AI models from various
+   providers including but not limited to:
+   - Google (Gemini models)
+   - OpenAI (GPT models)
+   - Anthropic (Claude models)
+   - Qwen (Qwen models)
+   - Other providers available through OpenRouter
+
+3. **Data Usage**: When using AI models through this software:
+   - Your input data (text and images) may be sent to third-party AI service
+     providers for processing
+   - These providers may use your data in accordance with their respective
+     privacy policies and terms of service
+   - You retain intellectual property rights over your content, but grant
+     providers necessary licenses to process your requests
+
+DISCLAIMERS
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ADDITIONAL DISCLAIMERS:
+
+- The authors make no warranties regarding the accuracy, reliability, or
+  appropriateness of AI-generated outputs
+- AI models may produce errors, hallucinations, or inappropriate content
+- The authors shall not be liable for any issues arising from:
+  * Use of third-party AI services
+  * Accuracy or quality of AI-generated outputs
+  * Data handling by third-party providers
+  * Violations of third-party terms of service
+
+COMPLIANCE
+
+You are responsible for ensuring your use of this software and any AI-generated
+content complies with:
+- All applicable laws and regulations
+- Google's Terms of Service
+- Google's Generative AI Additional Terms
+- Terms of service of all third-party providers (OpenRouter, AI model providers)
+- Any other applicable terms and conditions
+
+By using this software, you agree to comply with all applicable terms of service
+and acknowledge that your use of AI services is at your own risk.
+
+For questions about licensing or terms, please refer to:
+- Google AI Studio: https://aistudio.google.com/
+- Google Terms of Service: https://policies.google.com/terms
+- Google Generative AI Terms: https://policies.google.com/terms/generative-ai
+- OpenRouter Terms: https://openrouter.ai/terms
